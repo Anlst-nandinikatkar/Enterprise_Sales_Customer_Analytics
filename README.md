@@ -19,3 +19,10 @@ To analyze retail sales and customer data using SQL, Excel, and Power BI to iden
 -How can customer segmentation help improve retention strategies?
 
 ## Dashboard link
+- <a href="https://github.com/Anlst-nandinikatkar/Enterprise_Sales_Customer_Analytics/blob/main/Screenshot%202026-12-27%20160828.png">view dashboard<a/a>
+
+
+## Dashboard
+
+
+  
