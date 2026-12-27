@@ -24,5 +24,7 @@ To analyze retail sales and customer data using SQL, Excel, and Power BI to iden
 
 ## Dashboard
 
+<img width="1800" height="711" alt="Screenshot 2026-12-27 160828" src="https://github.com/user-attachments/assets/b55e7873-4556-4eb3-ae75-213f50b035fd" />
+
 
   
