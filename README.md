@@ -1,2 +1,3 @@
 # Enterprise_Sales_Customer_Analytics
-Developed an end-to-end Sales &amp; Customer Analytics project using SQL, Excel and Power BI to analyze revenue trends, customer behaviour, product performance, RFM segmentation and business KPIs.
+## Project Objective
+To analyze retail sales and customer data using SQL, Excel, and Power BI to identify revenue trends, evaluate product and sales channel performance, understand customer behaviour, and generate actionable business insights through KPI analysis and interactive dashboards.
